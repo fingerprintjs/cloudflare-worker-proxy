@@ -18,7 +18,7 @@ jobs:
       language: node
       language-version: 24
       prepare-command: pnpm build:release
-      github-release-files: 'dist/fingerprintjs-pro-cloudflare-worker.esm.js,dist/fingerprint-cloudflare-worker-proxy.js'
+      github-release-files: 'dist/fingerprintjs-pro-cloudflare-worker.esm.js,dist/fingerprint-cloudflare-worker-proxy.js,dist/metadata.json'
     secrets:
       APP_PRIVATE_KEY: ${{ secrets.APP_PRIVATE_KEY }}
       RUNNER_APP_PRIVATE_KEY: ${{ secrets.RUNNER_APP_PRIVATE_KEY }}

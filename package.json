@@ -17,7 +17,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "build:release": "pnpm build && ./scripts/copy-worker-script-for-release.sh",
+    "build:release": "pnpm build && ./scripts/copy-worker-script-for-release.sh && node ./scripts/generate-release-metadata.mjs",
     "lint": "eslint --max-warnings 0",
     "lint:fix": "pnpm lint --fix",
     "test": "vitest --run",
