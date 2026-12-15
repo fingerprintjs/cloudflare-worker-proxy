@@ -1,5 +1,11 @@
 # Fingerprint Cloudflare Worker Proxy Integration
 
+## 1.7.2
+
+### Patch Changes
+
+- Publish `metadata.json` with the worker's `compatibility_date` as a GitHub release asset. ([d99810f](https://github.com/fingerprintjs/cloudflare-worker-proxy/commit/d99810f7c688c53abf341e031455ea264994bca5))
+
 ## 1.7.1
 
 ### Patch Changes
